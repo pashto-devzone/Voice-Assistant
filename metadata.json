@@ -1,0 +1,6 @@
+{
+  "name": "Voice Agent",
+  "description": "Offline on-device voice assistant that automates phone tasks locally using on-device speech recognition and language models.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

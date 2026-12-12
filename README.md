@@ -1,11 +1,15 @@
-<div align="center">
+# Voice Agent
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+An offline, on-device Android voice assistant built with Jetpack Compose, Material 3, Hilt, Room, DataStore, WorkManager, Vosk STT, MediaPipe LLM Inference (behind `LocalLlmRuntime` for swappable `llama.cpp`), `AccessibilityService` automation, and Google Play Billing.
 
-  <h1>Built with AI Studio</h2>
+## Required Configuration Before Publishing / Live Model Downloads
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+1. **Offline Model Hosting & SHA-256 Checksums**
+   Edit `/app/src/main/java/com/example/config/ModelRegistryConfig.kt`:
+   - Set `LLM_BASE_URL` and `VOSK_BASE_URL` to your HTTPS CDN or release mirror.
+   - Replace each `sha256` placeholder in `MODEL_REGISTRY_JSON` with the real lowercase 64-character SHA-256 digest of the hosted model file.
+   - Supported languages (`en`, `ur`, `ar`, `hi`, `es`) can be extended in `SUPPORTED_SPEECH_LANGUAGES`.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+2. **Google Play Billing Subscription IDs**
+   Edit `/app/src/main/java/com/example/config/BillingConfig.kt`:
+   - Set `SUB_MONTHLY_PRODUCT_ID`, `SUB_YEARLY_PRODUCT_ID`, and `FREE_TRIAL_OFFER_TAG` to match your Google Play Console subscription products and base plans/offers.

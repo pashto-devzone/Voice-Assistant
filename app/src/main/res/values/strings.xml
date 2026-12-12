@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Voice Agent</string>
+    <string name="tile_voice_agent_label">Voice Agent</string>
+    <string name="accessibility_service_description">Reads visible screen elements only when triggered by your voice or routine, and performs taps, scrolls, or text entry on your behalf completely offline.</string>
+
+    <!-- Notification Channels & Download Notifications -->
+    <string name="notification_channel_downloads_name">Model Downloads</string>
+    <string name="notification_channel_downloads_desc">Progress updates for offline speech and language models.</string>
+    <string name="notification_channel_listening_name">Voice Listening</string>
+    <string name="notification_channel_listening_desc">Active offline microphone listening indicator.</string>
+    <string name="notification_downloading_title">Downloading %1$s</string>
+    <string name="notification_verifying_title">Verifying %1$s</string>
+    <string name="notification_verifying_text">Checking SHA-256…</string>
+    <string name="notification_complete_title">%1$s ready</string>
+    <string name="notification_complete_text">Verified and stored offline.</string>
+    <string name="notification_failed_title">Paused: %1$s</string>
+    <string name="notification_action_pause">Pause</string>
+    <string name="notification_action_cancel">Cancel</string>
+
+    <!-- Notices & Warnings -->
+    <string name="low_ram_friendly_notice">Your device has limited memory, so the assistant may respond a little slower. Everything still works.</string>
+    <string name="insufficient_storage_title">Not enough storage</string>
+    <string name="insufficient_storage_message">Needs %1$s (%2$s free). Free %3$s to download.</string>
+
+    <!-- Heavy Model Warning -->
+    <string name="heavy_model_warning_title">Model exceeds device RAM</string>
+    <string name="heavy_model_warning_body">%1$s recommends %2$s RAM (device has %3$s). Responses may be slower.</string>
+    <string name="heavy_model_warning_confirm">Use anyway</string>
+    <string name="heavy_model_warning_cancel">Keep recommended</string>
+</resources>
